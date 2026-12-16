@@ -10,6 +10,8 @@
 # --- Whole private project folders ---
 /App/
 /OnSwerveWeb/
+# the folder on disk still has its old name, keep it private
+/MotoBuddyWeb/
 /Rev1.0/Alpha/
 /Rev1.0/MotoTest/
 /Rev1.0/V1.15/
