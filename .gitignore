@@ -1,5 +1,5 @@
 # =====================================================================
-# OnSwerve — public showcase repo
+# PipMoto — public showcase repo
 #
 # This repo is meant to show the PCB design and embedded-systems work,
 # not to ship it. Only photos/videos and top-level write-ups are public.
@@ -9,7 +9,7 @@
 
 # --- Whole private project folders ---
 /App/
-/OnSwerveWeb/
+/PipMotoWeb/
 # the folder on disk still has its old name, keep it private
 /MotoBuddyWeb/
 /Rev1.0/Alpha/

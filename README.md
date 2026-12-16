@@ -1,6 +1,6 @@
-# OnSwerve
+# PipMoto
 
-OnSwerve is a custom motorcycle companion device: a round, handlebar-mounted
+Pip is a custom motorcycle companion device: a round, handlebar-mounted
 display that pairs with a phone app over Bluetooth to track ride performance
 (0–60 time, launches, lean angle mapped against speed, GPS-based stats) and
 surface it at a glance while riding.
